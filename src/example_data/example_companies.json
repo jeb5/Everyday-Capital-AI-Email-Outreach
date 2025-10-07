@@ -1,0 +1,34 @@
+[
+  {
+    "description": "A company that provides booking software for vets",
+    "details": {
+      "industry": "Reservation Software",
+      "isSoftware": true,
+      "isHighlyRegulated": false
+    }
+  },
+  {
+    "description": "A company that supplies weapons to the US military",
+    "details": {
+      "industry": "Defense",
+      "isSoftware": false,
+      "isHighlyRegulated": true
+    }
+  },
+  {
+    "description": "A fintech company that provides banking services to high risk customers",
+    "details": {
+      "industry": "Fintech",
+      "isSoftware": true,
+      "isHighlyRegulated": true
+    }
+  },
+  {
+    "description": "A confectionary company operating in Australia and New Zealand, specialising in chocolate",
+    "details": {
+      "industry": "Food and Beverage",
+      "isSoftware": false,
+      "isHighlyRegulated": false
+    }
+  }
+]

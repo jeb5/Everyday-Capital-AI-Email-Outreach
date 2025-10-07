@@ -1,0 +1,34 @@
+[
+  {
+    "input": {
+      "companyDetails": {
+        "ceoName": "Jane Doe",
+        "companyName": "Vet Vistors Ltd",
+        "companyDescription": "A company that provides booking software for vets",
+        "emailTone": "warm"
+      },
+      "industryDetails": {
+        "industry": "Booking Software",
+        "isSoftware": true,
+        "isHighlyRegulated": false
+      }
+    },
+    "modelResponse": "Dear Jane,\n\nWe believe Vet Visitors is operating in a high-growth industry with strong potential. The veterinary sector is expanding rapidly, driven by rising pet ownership and advances in pet healthcare, and Vet Visitors is well positioned to capitalize on these trends.\n\nWe have a proven track record investing in software businesses across Australia and New Zealand. Let’s schedule a short call to discuss how we can work together?\n\nBest regards,\nEveryday Capital"
+  },
+  {
+    "input": {
+      "companyDetails": {
+        "ceoName": "Jason Smith",
+        "companyName": "SafeBanking Inc",
+        "companyDescription": "A fintech company that provides banking services to high risk customers",
+        "emailTone": "direct"
+      },
+      "industryDetails": {
+        "industry": "Fintech",
+        "isSoftware": true,
+        "isHighlyRegulated": true
+      }
+    },
+    "modelResponse": "Dear Jason,\n\nI hope this note finds you well. I’m reaching out because we’re genuinely interested in the work SafeBanking Inc is doing. Serving high-risk customers in the banking sector is challenging and highly regulated, and we recognize the expertise required to operate successfully in this space.\n\nWe have a long history of investing in software businesses in Australia and New Zealand, and we’ve gained extensive experience supporting companies that operate in regulated industries. It would be a pleasure to explore how we might be able to support you too. Would you be open to a brief conversation to share ideas and see if there’s a good fit?\n\nKind regards,\nEveryday Capital"
+  }
+]

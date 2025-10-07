@@ -1,0 +1,21 @@
+{
+  "name": "everyday-capital-ai-outreach",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "jeb nicholson",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "node src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^6.2.0",
+    "zod": "^3.25.76"
+  }
+}
